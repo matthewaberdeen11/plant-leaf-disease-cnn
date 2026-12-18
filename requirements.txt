@@ -1,6 +1,11 @@
+
 kagglehub
 pandas
 matplotlib
 pillow
 scikit-learn
-ipykerneltensorflow
+ipykernel
+tensorflow==2.16.2; sys_platform == "darwin" and platform_machine == "x86_64"
+tensorflow; sys_platform != "darwin" or platform_machine != "x86_64"
+streamlit==1.45.1
+setuptools==70.3.0; sys_platform == "darwin" and platform_machine == "x86_64"
